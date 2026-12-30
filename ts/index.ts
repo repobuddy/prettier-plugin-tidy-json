@@ -31,15 +31,13 @@ export const parsers = {
 
 // TODO: figure out why printers are not being called
 export const printers = {
-  "json": {
+  'json': {
     print(path: any, _options: any, _print: (path: any) => any) {
-      console.log('print called')
       const node = path.getValue()
-      console.log(path, node)
       return node.value
     },
     embed() {
-      console.log('embed called')
+      return undefined
     }
   }
 }

@@ -7,3 +7,5 @@ ignores:
   - "jest-junit"
   - "npm-check-updates"
   - "semantic-release"
+  # used by .jest/setup.js, which depcheck does not scan
+  - "tsc-silent"
